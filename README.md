@@ -1,54 +1,47 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Interdisciplinary Designer — Seeking Patterns in Complexity." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.gif">
+  <img src="assets/banner-light.gif" alt="Painterly lake at dusk with sakura petals falling from a blossoming tree" width="100%">
 </picture>
-
-<br>
-
-I work where design, code, AI, and complex systems overlap — making hard things feel simple to use.
-
-I started in engineering, moved into design, and now spend most of my time in the space between the two: prototyping with code, building small tools, and figuring out how AI changes the way interfaces get made. Currently designing products at Pixeldust, based in Mumbai.
-
-<br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/label-working-with-dark.svg">
-  <img src="assets/label-working-with-light.svg" alt="Working with" height="36">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/intro-dark.gif">
+  <img src="assets/intro-light.gif" alt="Shreyas Bhosale, Mumbai, India. Somewhere between design, technology and imagination." width="452">
 </picture>
 
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)&nbsp;&nbsp;![Framer](https://img.shields.io/badge/Framer-0055FF?style=flat-square&logo=framer&logoColor=white)&nbsp;&nbsp;![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)&nbsp;&nbsp;![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)&nbsp;&nbsp;![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+<a href="https://sayerhs.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-portfolio-dark.svg"><img src="assets/nav-portfolio-light.svg" alt="Portfolio" height="20"></picture></a><a href="mailto:shreyasbhosle89@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-email-dark.svg"><img src="assets/nav-email-light.svg" alt="Email" height="20"></picture></a><a href="https://www.linkedin.com/in/shreyasbhosale/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-linkedin-dark.svg"><img src="assets/nav-linkedin-light.svg" alt="LinkedIn" height="20"></picture></a><a href="https://x.com/saayerhs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-x-dark.svg"><img src="assets/nav-x-light.svg" alt="X" height="20"></picture></a><a href="https://refrakt.app/shreyas"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-refrakt-dark.svg"><img src="assets/nav-refrakt-light.svg" alt="Refrakt" height="20"></picture></a><a href="https://drive.google.com/file/d/12Ft2nj3CUvBjyttjrJgf8ixg0Y-sMzz7/view"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-resume-dark.svg"><img src="assets/nav-resume-light.svg" alt="Résumé" height="20"></picture></a>
 
-<sub>TypeScript / React — learning in public.</sub>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg">
+  <img src="assets/about-light.svg" alt="[01] Interdisciplinary designer exploring ideas through interfaces, code and experimentation. [02] Senior Product Designer at Pixeldust, designing and building products across different domains. [03] Exploring frontend development, creative coding and AI, learning TypeScript and React in public." width="100%">
+</picture>
 
-<br>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/building-dark.svg">
+  <img src="assets/building-light.svg" alt="Building: Claude Design to Figma (planning), Visual Agent (planning), Play Against Shreyas (building), Humané (testing)." width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/label-terminal-dark.svg">
+  <img src="assets/label-terminal-light.svg" alt="In your terminal. Same portfolio, in your terminal." width="100%">
+</picture>
+
+```sh
+ssh term.sayerhs.com
+```
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/label-writing-dark.svg">
-  <img src="assets/label-writing-light.svg" alt="Writing" height="36">
+  <img src="assets/label-writing-light.svg" alt="Sometimes I write" width="100%">
 </picture>
 
-[The Hardest Part Wasn't Animation. It Was Getting Started.](https://medium.com/@shreyasbhosle89/the-hardest-part-wasnt-animation-it-was-getting-started-d3dd68901462) — on how Figma Motion removed the friction of getting started.
-
-<br>
+<a href="https://medium.com/@shreyasbhosle89/the-hardest-part-wasnt-animation-it-was-getting-started-d3dd68901462"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-post-dark.svg"><img src="assets/card-post-light.svg" alt="The Hardest Part Wasn't Animation. It Was Getting Started. On how Figma Motion removed the friction of getting started." width="50%"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-next-dark.svg"><img src="assets/card-next-light.svg" alt="Next post: coming soon. Currently busy procrastinating on it. Very productively." width="50%"></picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/label-find-me-dark.svg">
-  <img src="assets/label-find-me-light.svg" alt="Find me" height="36">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/cast-dark.svg">
+  <img src="assets/cast-light.svg" alt="Contributors of my life: Joey the dog, Mithu the ringneck, Bithu the plum-head, Kiko the cockatiel, and the fish Orochi and Red." width="100%">
 </picture>
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-FED259?style=flat-square&logoColor=0F0F0E)](https://sayerhs.com)&nbsp;&nbsp;[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shreyasbhosale/)&nbsp;&nbsp;[![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/saayerhs)&nbsp;&nbsp;[![Refrakt](https://img.shields.io/badge/Refrakt-6600FF?style=flat-square)](https://refrakt.app/shreyas)&nbsp;&nbsp;[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:shreyasbhosle89@gmail.com)
-
-<!--
-Projects section — add here once repos are public. Generate a matching
-label with scripts/build.py (label("Building", theme)) and drop it in like
-the others. See scripts/README.md for how to run it.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/label-building-dark.svg">
-  <img src="assets/label-building-light.svg" alt="Building" height="36">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
+  <img src="assets/footer-light.svg" alt="Curious about how things work and what else they could become. Designed and built with love by Shreyas." width="100%">
 </picture>
-
-| Project | What it is | Stack |
-| --- | --- | --- |
-| [name](repo-link) | one line on what it does | · |
--->

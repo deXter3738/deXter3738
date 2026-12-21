@@ -20,7 +20,9 @@ _cache = {}
 
 def _load(key):
     if key not in _cache:
-        path = FONTS[key]
+        # Named keys above, or any static instance fetch_fonts.py cut into
+        # fonts/ (inter-400, inter-500, disp-400, disp-500, mono-400).
+        path = FONTS.get(key) or os.path.join(FONTS_DIR, f"{key}.ttf")
         if not os.path.exists(path):
             raise FileNotFoundError(
                 f"No {key} font at {path}. Run `python scripts/fetch_fonts.py` "
